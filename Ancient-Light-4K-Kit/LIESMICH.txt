@@ -1,0 +1,40 @@
+﻿ANCIENT LIGHT - das Video in 4K selbst rendern
+==============================================
+
+So geht's (Windows 10 oder 11; Microsoft Edge ist auf jedem Windows schon dabei):
+
+1. Den Ordner "Ancient-Light-4K-Kit" auf den PC kopieren, z. B. nach C:\Video\
+   Tipp: Wenn du das Repository als ZIP von GitHub geladen hast, zuerst
+   Rechtsklick auf die ZIP-Datei > Eigenschaften > unten "Zulassen" anhaken > OK,
+   und erst dann entpacken. Dann meldet sich Windows nachher nicht.
+
+2. Doppelklick auf START.bat
+   Falls "Der Computer wurde durch Windows geschützt" erscheint:
+   auf "Weitere Informationen" und dann "Trotzdem ausführen" klicken.
+
+3. Warten. Beim ersten Start werden Node.js und FFmpeg (zusammen ca. 250 MB)
+   in den Unterordner "tools" geladen. Danach rendert dein PC den Film.
+   Fortschritt und Restzeit werden laufend angezeigt.
+
+4. Fertig: "Ancient-Light-4K.mp4" liegt im Kit-Ordner
+   (3840 x 2160 Pixel, 30 Bilder/s, 9:51 Minuten, Ton AAC 320 kbit/s).
+   Der Explorer öffnet sich am Schluss automatisch an der richtigen Stelle.
+
+
+Gut zu wissen
+-------------
+- Freier Speicherplatz: bitte ca. 10 GB (das fertige Video hat etwa 3-5 GB).
+- Dauer: auf einem PC mit RTX 4090 grob 15-40 Minuten.
+- Abbrechen ist kein Problem: Fenster schliessen. Beim nächsten Start von
+  START.bat geht es dort weiter, wo es aufgehört hat.
+- START_FullHD.bat macht stattdessen eine Full-HD-Version (1920 x 1080),
+  schneller und kleiner: "Ancient-Light-1080p.mp4".
+- Es wird nichts installiert und nichts ausserhalb dieses Ordners verändert.
+  Zum Entfernen einfach den ganzen Ordner löschen.
+- Die Animation berechnet die Grafikkarte (über Edge oder Chrome, unsichtbar
+  im Hintergrund). Kodiert wird mit NVENC der NVIDIA-Karte, sonst mit dem
+  Prozessor. Falls sich doch ein Browserfenster öffnet: einfach offen lassen,
+  nicht schliessen und nicht minimieren (es darf hinter anderen Fenstern liegen).
+- Der PC sollte während des Renderns nicht in den Energiesparmodus gehen.
+- Falls etwas schiefgeht: Die Meldung im schwarzen Fenster abfotografieren
+  oder kopieren, dann kann ich helfen.

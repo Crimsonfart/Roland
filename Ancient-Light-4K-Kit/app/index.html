@@ -1,0 +1,10 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="fonts/fonts.css"><style>
+html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#000}
+canvas,svg{position:absolute;left:0;top:0;width:1920px;height:1080px}
+text{font-kerning:normal;text-rendering:geometricPrecision}
+</style></head><body><div id="stage"><canvas id="gl" width="1920" height="1080"></canvas><svg id="ov" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg"></svg></div>
+<script src="js/gl.js"></script><script src="js/ov.js"></script><script src="js/sky.js"></script><script src="js/main.js"></script>
+<script src="js/s_pro.js"></script><script src="js/s_ic.js"></script><script src="js/s_m31.js"></script><script src="js/s_m31b.js"></script><script src="js/s_m33.js"></script><script src="js/s_fin.js"></script>
+<script>init().catch(e=>{console.error('INIT ERROR',e.stack||e);window.INITERR=String(e.stack||e)})</script>
+</body></html>

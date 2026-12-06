@@ -1,0 +1,9 @@
+{
+  "name": "ancient-light-render",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Renders the Ancient Light documentary on this computer (Edge/Chrome + FFmpeg)",
+  "dependencies": {
+    "playwright-core": "1.63.0"
+  }
+}
